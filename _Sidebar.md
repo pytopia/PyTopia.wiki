@@ -4,4 +4,4 @@
 
 **Learn how to use WSL**
 
-* [WSL installation guideline](WSL-installation-guideline)
+* [WSL installation guideline](WSL-installation-guideline)[فارسی](WSL-راهنمای-نصب)
