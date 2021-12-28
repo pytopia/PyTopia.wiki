@@ -25,7 +25,7 @@ dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux 
 ```
 **Ensure that your device virtualization functionality is enabled in the BIOS.** 
 
-### Step 2 : Step 5 - Set WSL 2 as your default version
+### Step 2 :Set WSL 2 as your default version
 Open PowerShell and run this command to set WSL 2 as the default version when installing a new Linux distribution:
 ```PowerShell
 wsl --set-default-version 2
