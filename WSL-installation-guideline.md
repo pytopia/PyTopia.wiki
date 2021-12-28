@@ -1,5 +1,3 @@
-# **WSL installation guideline**
-
 ## What is Windows Subsystem For Linux (WSL)?
 
 The Windows Subsystem for Linux (WSL) is a feature of the Windows operating system that enables you to run a Linux file system, along with Linux command-line tools and GUI apps, directly on Windows, alongside your traditional Windows desktop and apps. See the about page for more details.
