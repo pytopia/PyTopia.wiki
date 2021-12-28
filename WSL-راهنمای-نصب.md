@@ -14,7 +14,7 @@ Windows Subsystem for Linux (WSL) یکی از قابلیت های سیستم ع�
 * برای سیستم های X64: نسخه 1903 یا بالاتر، با ساخت 18362 یا بالاتر.
 * برای سیستم های ARM64: نسخه 2004 یا بالاتر، با ساخت 19041 یا بالاتر.
 
-### قدم اول: قابلیت "Windows Subsystem for Linux" را ویندوز فعال کنید:
+### قدم اول: قابلیت "Windows Subsystem for Linux" را در ویندوز فعال کنید:
 یک پاورشل را به حالت مدیر سیستم باز کنید و دستورات زیر را وارد کنید:
 
 <div dir=ltr>
@@ -45,7 +45,6 @@ wsl --set-default-version 2
 
 ![ubuntu_microsoft_stroe](https://user-images.githubusercontent.com/82142947/147591567-bf93d0d4-2813-40b4-ac52-6b1931949815.jpg)
 
-یا
 
 * یا آن را به صورت دستی از طریق [این لینک](https://docs.microsoft.com/en-us/windows/wsl/install-manual) دانلود و نصب کنید. 
 
@@ -60,9 +59,9 @@ wsl --set-default-version 2
 ### قدم پنجم 
 WSL شما آماده بهره برداری است !
 یک قدم اختیاری دیگر هم باقی مانده که توصیه می کنم انجام دهید.
-نرم افزار  **Windows Terminal** را نصب کنید تا بتوانید زبانه ها متعددی در هر پنجره داشته باشید بر روی پس زمینه ،رنگ ها و فونت ها ها کنترل بیشتری داشته باشید.
+نرم افزار  **Windows Terminal** را نصب کنید تا بتوانید زبانه ها متعددی در هر پنجره داشته باشید بر روی پس زمینه ،رنگ ها و فونت ها  کنترل بیشتری داشته باشید.
 
-شما می توانید ویندوز ترمینال را به راحتی از مایکروسافت استور دانلود کنید و یا به صورت دستی آن را از [این مخزن](https://github.com/microsoft/terminal/releases):
+شما می توانید ویندوز ترمینال را به راحتی از مایکروسافت استور دانلود کنید و یا به صورت دستی آن را از [این مخزن](https://github.com/microsoft/terminal/releases) دانلود کنید:
 
 [Microsoft.WindowsTerminal_1.11.3471.0_8wekyb3d8bbwe.msixbundle](https://github.com/microsoft/terminal/releases/download/v1.11.3471.0/Microsoft.WindowsTerminal_1.11.3471.0_8wekyb3d8bbwe.msixbundle)
 
@@ -78,7 +77,7 @@ wsl --unregister Ubuntu-20.04
 ```
 </div>
 
-* قدم دوم : وارد **Settings** شوید و سپس از قسمت **Add or Remove Programs** **Ubuntu 20.04** را پاک کنید.
+* قدم دوم : وارد **Settings** شوید و سپس از قسمت **Ubuntu 20.04** ، **Add or Remove Programs**  را پاک کنید.
 
 
 </div>
