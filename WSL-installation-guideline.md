@@ -32,4 +32,25 @@ wsl --set-default-version 2
 ```
 ### Step 3 : Install WSL
 * You can easily use the Microsoft Store to download and install **Ubuntu 20.04 LTS**
+
+OR
+
 * You may also manually install the wsl by downloading the installation file from [This LINK.](https://docs.microsoft.com/en-us/windows/wsl/install-manual). 
+
+### Step 4 : Set Username and Password 
+Set and remember your username and password. Note that the **\*** characters you normally see when entering passwords are not visible when entering passwords, but WSL receives your password correctly. 
+
+### Step 5 
+Your WSL is ready to use! 
+
+There is one more optional step that I recommend you take.
+Install **Windows Terminal** to have several tabs in a single window and more flexibility over fonts, styles, and backgrounds. 
+You can download it from **Microsoft Store** or download and install it manually from [This Repo](https://github.com/microsoft/terminal/releases):
+[Microsoft.WindowsTerminal_1.11.3471.0_8wekyb3d8bbwe.msixbundle](https://github.com/microsoft/terminal/releases/download/v1.11.3471.0/Microsoft.WindowsTerminal_1.11.3471.0_8wekyb3d8bbwe.msixbundle)
+
+## How can I uninstall WSL?
+* Step 1 : RUN PowerShell as administrator and use the command below:
+```PowerShell
+wsl --unregister Ubuntu-20.04
+```
+* Step 2 : Go to the **Settings** --> **Add or Remove Programs** --> **Uninstall Ubuntu 20.04**
