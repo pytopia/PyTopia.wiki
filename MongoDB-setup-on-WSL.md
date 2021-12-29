@@ -136,7 +136,7 @@ Use the Mongo database using the IP and port you obtained in step 6
 import pymongo
 client = pymongo.MongoClient(host="172.27.0.1", port=27017)
 ```
-We may utilize the $MONG HOST environment variable to prevent to enter the correct the IP address in Python code every time we restart the system: 
+We may utilize the ```$MONGO_HOST``` environment variable to prevent to enter the correct the IP address in Python code every time we restart the system: 
 ```python
 import os
 import pymongo
