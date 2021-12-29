@@ -7,3 +7,6 @@
 * [WSL installation guideline](WSL-installation-guideline)&nbsp;&nbsp;&nbsp;[(فارسی)](WSL-راهنمای-نصب)
 * [MongoDB setup on WSL](https://github.com/pytopia/pytopia/wiki/MongoDB-setup-on-WSL)&nbsp;&nbsp;&nbsp;[(فارسی)](WSL--در-MongoDB-راه-اندازی)
 
+**Learn how to use Anaconda**
+
+* [Install Anaconda on Ubuntu and WSL](Install-Anaconda-on-Ubuntu-and-WSL)
