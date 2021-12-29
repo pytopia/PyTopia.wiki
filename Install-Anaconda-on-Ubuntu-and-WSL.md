@@ -57,7 +57,7 @@ if your Ubuntu shell is Bash, just run the following command:
 ```bash
 conda init bash
 ```
-But if your Linux shell is ZS, click the following command:
+But if your Ubuntu shell is ZSH, Enter the following command:
 ```bash
 conda init zsh
 ```
