@@ -5,4 +5,5 @@
 **Learn how to use WSL**
 
 * [WSL installation guideline](WSL-installation-guideline)&nbsp;&nbsp;&nbsp;[(فارسی)](WSL-راهنمای-نصب)
-* [MongoDB setup on WSL](https://github.com/pytopia/pytopia/wiki/MongoDB-setup-on-WSL)
+* [MongoDB setup on WSL](https://github.com/pytopia/pytopia/wiki/MongoDB-setup-on-WSL)&nbsp;&nbsp;&nbsp;[(فارسی)](WSL--در-MongoDB-راه-اندازی)
+
