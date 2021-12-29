@@ -9,4 +9,4 @@
 
 **Learn how to use Anaconda**
 
-* * [Install Anaconda on Ubuntu and WSL](Install-Anaconda-on-Ubuntu-and-WSL)&nbsp;&nbsp;&nbsp;[فارسی](WSL-راه-اندازی-آناکوندا-بر-روی-اوبونتو-و)
+* * [Install Anaconda on Ubuntu and WSL](Install-Anaconda-on-Ubuntu-and-WSL)&nbsp;&nbsp;&nbsp;[(فارسی)](WSL-راه-اندازی-آناکوندا-بر-روی-اوبونتو-و)
