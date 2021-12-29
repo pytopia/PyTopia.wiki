@@ -1,4 +1,4 @@
-# Welcome to the pytopia WIKI!
+# Welcome to the Pytopedia
 
 * [Home](https://github.com/pytopia/pytopia/wiki)
 
