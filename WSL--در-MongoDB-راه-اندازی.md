@@ -158,9 +158,9 @@ cd /mnt/c/Program\ Files/MongoDB/Server
 cd $(ls -d */|head -n 1)
 cd bin
 export MONGO_HOST=$(cat /etc/resolv.conf | grep nameserver | sed "s/nameserver\ //")
-sudo cp mongod.cfg /tmp/mongod.cfg
-sed  -i "s/[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}/$MONGO_HOST/" /tmp/mongod.cfg
-sudo cat /tmp/mongod.cfg > mongod.cfg
+sudo cp mongod.cfg ~/.mongod_temp.cfg
+sed  -i "s/[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}/$MONGO_HOST/" ~/.mongod_temp.cfg
+sudo cat ~/.mongod_temp.cfg > mongod.cfg
 echo "host: $MONGO_HOST  port:27017"
 cd' > ~/findmongo
 ```
