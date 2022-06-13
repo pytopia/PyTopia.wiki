@@ -25,7 +25,7 @@ In this step, we first enter the `/tmp` folder and download the latest version o
 cd  /tmp
 ```
 ```bash
-curl https://repo.anaconda.com/archive/Anaconda3-2021.11-Linux-x86_64.sh --output anaconda.sh
+curl https://repo.anaconda.com/archive/Anaconda3-2022.05-Linux-x86_64.sh --output anaconda.sh
 ```
 ### Step 3: Verify that the download was successful. 
 We verify the file hash to ensure that the file we downloaded matches the version we're looking at.
@@ -33,7 +33,7 @@ The hash of the file should be the same as the hash shown below.
 ```bash
 sha256sum  /tmp/anaconda.sh
 ```
-```fedf9e340039557f7b5e8a8a86affa9d299f5e9820144bd7b92ae9f7ee08ac60```
+```a7c0afe862f6ea19a596801fc138bde0463abcbce1b753e8d5c474b506a2db2d```
 
 You can access different hash versions of Anaconda through this link .
 
